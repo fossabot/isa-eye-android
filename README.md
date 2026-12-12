@@ -1,4 +1,6 @@
 # ISA Eye - Budget Your ISA - Android app
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Fdylmye%2Fisa-eye-android.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2Fdylmye%2Fisa-eye-android?ref=badge_shield)
+
 ## [Web & Infra](https://github.com/dylmye/isa-eye) | [Android](https://github.com/dylmye/isa-eye-android)
 
 A privacy-first app for keeping track of your ISA allowance.
@@ -397,3 +399,6 @@ scripts/generate-launcher-icons.sh
 
 ISC. Third-party notices, including SQLCipher's BSD licence, are in
 [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
+
+
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Fdylmye%2Fisa-eye-android.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2Fdylmye%2Fisa-eye-android?ref=badge_large)
